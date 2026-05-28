@@ -1,4 +1,4 @@
-using System.Diagnostics.Contracts;
+
 /*
 Console.WriteLine("Digite o número para a tabuada: ");
 int numero = int.Parse(Console.ReadLine()!);

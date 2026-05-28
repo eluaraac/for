@@ -12,3 +12,4 @@ C:\Users\51686911882\Desktop\Workspace#\LP\for\obj\Debug\net9.0\refint\for.dll
 C:\Users\51686911882\Desktop\Workspace#\LP\for\obj\Debug\net9.0\for.pdb
 C:\Users\51686911882\Desktop\Workspace#\LP\for\obj\Debug\net9.0\for.genruntimeconfig.cache
 C:\Users\51686911882\Desktop\Workspace#\LP\for\obj\Debug\net9.0\ref\for.dll
+C:\Users\51686911882\Desktop\Workspace#\LP\for\obj\Debug\net9.0\for.sourcelink.json
